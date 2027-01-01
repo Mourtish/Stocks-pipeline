@@ -7,7 +7,7 @@ Watchlist: AAPL, MSFT, GOOGL, AMZN, TSLA, NVDA
 ## Status
 - [x] Real data from the Massive API
 - [x] Top mover logic with unit tests
-- [ ] Terraform backend
+- [x] Terraform backend
 - [ ] Ingestion (EventBridge, Lambda, DynamoDB)
 - [ ] API (`GET /movers`)
 - [ ] Website on S3
